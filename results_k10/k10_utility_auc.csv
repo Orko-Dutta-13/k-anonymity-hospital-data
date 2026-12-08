@@ -1,0 +1,4 @@
+QI set,AUC original,n original,AUC generalised+k=10,n kept
+Q3 +admission,0.5782,71518,0.5818,71324
+Q5 +main diagnosis,0.5995,71518,0.594,60789
+Q6 +payer,0.6044,71518,0.6005,48243

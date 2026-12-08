@@ -1,0 +1,7 @@
+QI set,records in classes where EVERY patient was readmitted <30 d (%),records in classes where NO patient was readmitted <30 d (%)
+Q1 age+gender,0.0,0.0
+Q2 +race,0.0,0.0
+Q3 +admission,0.0,0.44
+Q4 +length of stay,0.0,1.11
+Q5 +main diagnosis,0.0,9.72
+Q6 +payer,0.0,17.77

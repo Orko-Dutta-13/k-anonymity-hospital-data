@@ -1,0 +1,13 @@
+QI set,version,equivalence_classes,pct_unique (k=1),pct_in_class_k<5,min_k,avg_reid_risk_%
+Q1 age+gender,original values,22,0.0,0.0,1,0.03
+Q1 age+gender,generalised,9,0.0,0.0,3,0.01
+Q2 +race,original values,119,0.01,0.04,1,0.17
+Q2 +race,generalised,25,0.0,0.0,3,0.03
+Q3 +admission,original values,1761,0.71,2.46,1,2.46
+Q3 +admission,generalised,214,0.01,0.09,1,0.3
+Q4 +length of stay,original values,8092,5.15,13.72,1,11.31
+Q4 +length of stay,generalised,593,0.07,0.4,1,0.83
+Q5 +main diagnosis,original values,41268,44.75,69.72,1,57.7
+Q5 +main diagnosis,generalised,5075,2.09,7.8,1,7.1
+Q6 +payer,original values,52686,62.59,85.2,1,73.67
+Q6 +payer,generalised,10860,6.26,18.95,1,15.18

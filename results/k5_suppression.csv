@@ -1,0 +1,7 @@
+QI set,records suppressed to reach k=5 (%),min_k after,avg_reid_risk_% after
+Q1 age+gender,0.0,704,0.01
+Q2 +race,0.0,63,0.03
+Q3 +admission,0.09,5,0.26
+Q4 +length of stay,0.4,5,0.65
+Q5 +main diagnosis,7.8,5,3.15
+Q6 +payer,18.95,5,5.18

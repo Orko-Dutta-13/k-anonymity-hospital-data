@@ -1,0 +1,7 @@
+data/
+*.zip
+diabetic_data.csv
+IDs_mapping.csv
+IDS_mapping.csv
+diabetes+130-us+hospitals+for+years+1999-2008/
+__pycache__/
