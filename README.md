@@ -5,7 +5,7 @@ A short experiment: if a hospital table were released with only a few attributes
 ## Data
 
 - UCI Machine Learning Repository, "Diabetes 130-US Hospitals for Years 1999-2008": <https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008>
-- 101,766 hospital encounters, 47 attributes, 130 US hospitals. Check the licence on the dataset page. The data is **not** included in this repository.
+- 101,766 hospital encounters, 47 attributes, 130 US hospitals. The dataset is licensed under CC BY 4.0. Citation: Clore, Cios, DeShazo and Strack (2014), Diabetes 130-US Hospitals for Years 1999-2008, UCI Machine Learning Repository, DOI 10.24432/C5230J. The data is not included in this repository.
 - Original study: Strack et al. (2014), *Impact of HbA1c Measurement on Hospital Readmission Rates*, BioMed Research International.
 - The dataset is already de-identified (no names, no ZIP codes, no exact dates; age is in 10-year bands). **"Original values" below therefore means the values as published, not truly raw data.** This experiment does not link the data to any outside source and does not try to identify anyone; it measures uniqueness only.
 
